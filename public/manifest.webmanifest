@@ -1,0 +1,15 @@
+{
+  "name": "PDF Toolkit",
+  "short_name": "PDF Toolkit",
+  "description": "Offline PDF, image, convert and security tools. Files stay on this device.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080711",
+  "theme_color": "#080711",
+  "icons": [
+    { "src": "icon/48.png", "sizes": "48x48", "type": "image/png" },
+    { "src": "icon/96.png", "sizes": "96x96", "type": "image/png" },
+    { "src": "icon/128.png", "sizes": "128x128", "type": "image/png" }
+  ]
+}

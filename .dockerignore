@@ -1,0 +1,8 @@
+node_modules
+.git
+.output
+.wxt
+dist-web
+chrome-mv3
+*.md
+.github
