@@ -1,0 +1,19 @@
+.gitignore
+  s_e7922aeed3b8cb::t_b811ff71465902 30-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.8",
+  "base_commit_sha": "8992dba024b4bede14d91d6cca13fe676489f144",
+  "prompts": {},
+  "sessions": {
+    "s_e7922aeed3b8cb": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "f28f1140-7ad0-4794-b2d6-38899199ead0",
+        "model": "grok-4.6"
+      },
+      "human_author": "cman10 <Manik.Chhabra@go-mmt.com>"
+    }
+  }
+}
